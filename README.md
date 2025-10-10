@@ -37,10 +37,4 @@ Library yang digunakan:
 - prettytable: untuk menampilkan tabel di terminal dengan rapi.
 - reportlab: untuk membuat file PDF.
 
-Lisensi:
-Program ini open source, kamu bebas gunakan dan modifikasi sesuai kebutuhan.
-
-Kontribusi:
-Ingin memperbaiki atau menambah fitur? Silakan fork repository dan kirim pull request.
-
 Terima kasih sudah melihat aplikasi ini!
