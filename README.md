@@ -13,7 +13,7 @@ Fitur utama:
 - Filter data berdasarkan skor risiko: Low, Medium, High.
 - Export data lengkap ke file PDF yang siap cetak atau disimpan.
 
-Data yang Dikelola:
+**Data yang Dikelola:**
   
   1.Sistem ini mengelola beberapa jenis data utama
 
@@ -28,7 +28,7 @@ Data yang Dikelola:
 
 Alur Kerja Sistem:
 
-1. Menambah Data Debitur
+**1. Menambah Data Debitur**
 
 1.Admin membuka menu “Tambah Data”.
 
@@ -41,7 +41,7 @@ Alur Kerja Sistem:
 5.Data disimpan ke daftar debitur
 
 
-2. Melihat dan Memfilter Data
+**2. Melihat dan Memfilter Data**
 
 1.Admin membuka menu “Tampilkan Data”.
 
@@ -50,7 +50,7 @@ Alur Kerja Sistem:
 3.Jika dibutuhkan, admin dapat memilih filter (Low/Medium/High Risk) untuk menampilkan data sesuai kategori risiko.
 
 
-3. Mengupdate Data
+**3. Mengupdate Data**
 
 1.Admin memilih ID debitur yang ingin diperbarui.
 
@@ -58,7 +58,8 @@ Alur Kerja Sistem:
 
 3.Sistem otomatis menghitung ulang skor risiko dan memperbarui tabel utama.
 
-4. Menghapus Data
+
+**4. Menghapus Data**
 
 1.Admin memilih ID debitur yang ingin dihapus.
 
@@ -66,7 +67,8 @@ Alur Kerja Sistem:
 
 3.Jika dikonfirmasi, data dihapus dari sistem.
 
-5.Mengekspor Data ke PDF
+
+**5.Mengekspor Data ke PDF**
 
 1.Admin memilih menu “Export ke PDF”.
 
@@ -77,7 +79,7 @@ Alur Kerja Sistem:
 4.Admin dapat langsung membuka atau mengunduh laporan tersebut.
 
 
-Manfaat Aplikasi:
+**Manfaat Aplikasi:**
 
 1.Membantu menganalisis risiko kredit calon debitur secara cepat dan akurat.
 
@@ -88,7 +90,7 @@ Manfaat Aplikasi:
 4.Dapat dijadikan dasar pengembangan menuju sistem penilaian kredit yang lebih kompleks.
 
 
-Hasil Output:
+**Hasil Output:**
 Setelah pengguna memilih menu Export ke PDF, sistem akan menghasilkan file laporan berisi data lengkap semua debitur.
 File tersebut akan tersimpan dengan nama data_debitur.pdf di dalam folder project dan dapat langsung dibuka dan didownload.
 
