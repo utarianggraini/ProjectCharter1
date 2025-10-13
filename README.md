@@ -15,7 +15,7 @@ Fitur utama:
 
 Data yang Dikelola:
   
-  1.Sistem ini mengelola beberapa jenis data utama
+    1.Sistem ini mengelola beberapa jenis data utama
 
   2.Data Debitur/Nasabah – berisi identitas seperti nama, NIK, pekerjaan, dan penghasilan.
 
