@@ -25,6 +25,7 @@ Data yang Dikelola:
     - Medium Risk
     - High Risk
 
+
 Alur Kerja Sistem:
 
 1.Admin atau analis menginput data calon debitur ke sistem.
@@ -35,6 +36,7 @@ Alur Kerja Sistem:
 
 4.Semua data dapat diekspor ke dalam format PDF untuk keperluan pelaporan atau arsip.
 
+
 Manfaat Aplikasi:
 
 1.Membantu menganalisis risiko kredit calon debitur secara cepat dan akurat.
@@ -44,6 +46,7 @@ Manfaat Aplikasi:
 3.Mempermudah admin atau analis kredit dalam memantau dan memperbarui data nasabah.
 
 4.Dapat dijadikan dasar pengembangan menuju sistem penilaian kredit yang lebih kompleks.
+
 
 Hasil Output:
 Setelah pengguna memilih menu Export ke PDF, sistem akan menghasilkan file laporan berisi data lengkap semua debitur.
