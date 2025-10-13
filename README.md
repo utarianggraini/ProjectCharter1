@@ -119,6 +119,6 @@ Pertama, **output di sistem**, yaitu tampilan data calon debitur dalam tabel rap
 
 Kedua, **output dalam bentuk file PDF**, yaitu laporan lengkap semua data debitur yang dapat langsung disimpan, dicetak, atau digunakan untuk pelaporan resmi. File ini bernama data_debitur.pdf dan berisi data identitas, keuangan, serta kategori risiko masing-masing debitur.
 
-Dengan output ini, pengguna dapat memantau, menganalisis, dan mendokumentasikan data calon debitur secara cepat dan profesional.
+Dengan output ini, pengguna dapat memantau, menganalisis, dan mendokumentasikan data calon debitur secara cepat dan tepat.
 
 Terima kasih sudah melihat aplikasi ini!
