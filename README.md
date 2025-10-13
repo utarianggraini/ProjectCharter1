@@ -2,10 +2,10 @@
 
 Hai! Ini adalah aplikasi sederhana untuk membantu kamu mengelola data calon debitur. Dengan aplikasi ini, kamu bisa menambahkan data baru, melihat daftar debitur, mengupdate, menghapus, memfilter berdasarkan skor risiko, dan juga mengekspor data ke file PDF.
 
-Tujuan Sistem Sistem ini dibuat untuk membantu bank atau lembaga keuangan dalam mengelola data calon debitur serta menilai tingkat risiko kredit yang dimiliki setiap nasabah.
+**Tujuan Sistem** Sistem ini dibuat untuk membantu bank atau lembaga keuangan dalam mengelola data calon debitur serta menilai tingkat risiko kredit yang dimiliki setiap nasabah.
 Tujuan utama sistem ini adalah memberikan kemudahan bagi analis atau admin dalam mengelola data debitur dan menghasilkan penilaian risiko secara otomatis berdasarkan data keuangan.
 
-Fitur utama:
+**Fitur utama:**
 - Menambah data debitur baru dengan validasi input NIK dan data keuangan.
 - Tampilkan semua data dalam tabel yang rapi dan jelas.
 - Update penghasilan dan pengeluaran berdasarkan ID debitur.
@@ -26,7 +26,7 @@ Fitur utama:
     - High Risk
 
 
-Alur Kerja Sistem:
+**Alur Kerja Sistem:**
 
 **1. Menambah Data Debitur**
 
