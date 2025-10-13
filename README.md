@@ -3,6 +3,7 @@
 Hai! Ini adalah aplikasi sederhana untuk membantu kamu mengelola data calon debitur. Dengan aplikasi ini, kamu bisa menambahkan data baru, melihat daftar debitur, mengupdate, menghapus, memfilter berdasarkan skor risiko, dan juga mengekspor data ke file PDF.
 
 **Permasalahan Utama:**
+
 Sebelum aplikasi ini dibuat, ditemukan beberapa masalah umum dalam proses analisis calon debitur:
 
 1.Input dan pengelolaan data masih manual.
