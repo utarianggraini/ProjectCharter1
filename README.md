@@ -115,7 +115,7 @@ Tujuan utama sistem ini adalah memberikan kemudahan bagi analis atau admin dalam
 
 Aplikasi ini menghasilkan **dua jenis output utama**.
 
-Pertama,**output di sistem**, yaitu tampilan data calon debitur dalam tabel rapi berisi informasi seperti nama, NIK, penghasilan, pengeluaran, dan skor risiko yang dihitung otomatis. Setiap tindakan seperti tambah, update, hapus, atau filter akan menampilkan notifikasi status agar pengguna tahu hasil prosesnya.
+Pertama, **output di sistem**, yaitu tampilan data calon debitur dalam tabel rapi berisi informasi seperti nama, NIK, penghasilan, pengeluaran, dan skor risiko yang dihitung otomatis. Setiap tindakan seperti tambah, update, hapus, atau filter akan menampilkan notifikasi status agar pengguna tahu hasil prosesnya.
 
 Kedua, **output dalam bentuk file PDF**, yaitu laporan lengkap semua data debitur yang dapat langsung disimpan, dicetak, atau digunakan untuk pelaporan resmi. File ini bernama data_debitur.pdf dan berisi data identitas, keuangan, serta kategori risiko masing-masing debitur.
 
