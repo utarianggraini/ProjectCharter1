@@ -2,6 +2,26 @@
 
 Hai! Ini adalah aplikasi sederhana untuk membantu kamu mengelola data calon debitur. Dengan aplikasi ini, kamu bisa menambahkan data baru, melihat daftar debitur, mengupdate, menghapus, memfilter berdasarkan skor risiko, dan juga mengekspor data ke file PDF.
 
+**Permasalahan Utama:**
+Sebelum aplikasi ini dibuat, ditemukan beberapa masalah umum dalam proses analisis calon debitur:
+
+1.Input dan pengelolaan data masih manual.
+Banyak data calon debitur dikumpulkan dalam bentuk spreadsheet, sehingga rawan kesalahan dan sulit dikontrol.
+
+2.Tidak ada sistem validasi otomatis.
+Kesalahan seperti NIK tidak valid atau data keuangan tidak masuk akal (misal penghasilan negatif) sering terjadi.
+
+3.Sulit menilai risiko kredit secara cepat.
+Perhitungan Debt to Income Ratio sering dilakukan manual, memakan waktu lama, dan tidak konsisten antar-analis.
+
+4.Tidak ada laporan otomatis.
+Setiap laporan kredit harus dibuat ulang dari awal dalam format Word atau Excel.
+
+5.Proses update dan penghapusan data tidak terstruktur.
+Sehingga data lama sering tertukar dengan data baru.
+
+Untuk menyelesaikan masalah-masalah di atas, dibuatlah aplikasi Manajemen Data Debitur dengan fitur-fitur yang saling terhubung dalam satu sistem otomatis.
+
 **Tujuan Sistem** Sistem ini dibuat untuk membantu bank atau lembaga keuangan dalam mengelola data calon debitur serta menilai tingkat risiko kredit yang dimiliki setiap nasabah.
 Tujuan utama sistem ini adalah memberikan kemudahan bagi analis atau admin dalam mengelola data debitur dan menghasilkan penilaian risiko secara otomatis berdasarkan data keuangan.
 
