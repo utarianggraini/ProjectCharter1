@@ -27,14 +27,53 @@ Data yang Dikelola:
 
 
 Alur Kerja Sistem:
+1. Menambah Data Debitur
 
-1.Admin atau analis menginput data calon debitur ke sistem.
+1.Admin membuka menu “Tambah Data”.
 
-2.Sistem akan menghitung skor risiko secara otomatis berdasarkan data keuangan yang diinput.
+2.Mengisi form berisi nama, NIK, pekerjaan, penghasilan, dan pengeluaran.
 
-3.Data dapat ditampilkan, diperbarui, dihapus, atau disaring sesuai kebutuhan.
+3.Sistem melakukan validasi NIK dan angka input.
 
-4.Semua data dapat diekspor ke dalam format PDF untuk keperluan pelaporan atau arsip.
+4.Sistem otomatis menghitung skor risiko berdasarkan perbandingan pengeluaran dan penghasilan.
+
+5.Data disimpan ke daftar debitur
+
+
+2. Melihat dan Memfilter Data
+
+1.Admin membuka menu “Tampilkan Data”.
+
+2.Semua data debitur muncul dalam tabel rapi.
+
+3.Jika dibutuhkan, admin dapat memilih filter (Low/Medium/High Risk) untuk menampilkan data sesuai kategori risiko.
+
+
+3. Mengupdate Data
+
+1.Admin memilih ID debitur yang ingin diperbarui.
+
+2.Memasukkan nilai penghasilan/pengeluaran baru.
+
+3.Sistem otomatis menghitung ulang skor risiko dan memperbarui tabel utama.
+
+4. Menghapus Data
+
+1.Admin memilih ID debitur yang ingin dihapus.
+
+2.Sistem menampilkan konfirmasi “Yakin ingin menghapus data ini?”
+
+3.Jika dikonfirmasi, data dihapus dari sistem.
+
+5.Mengekspor Data ke PDF
+
+1.Admin memilih menu “Export ke PDF”.
+
+2.Sistem mengambil semua data debitur dan menyusunnya dalam laporan tabel.
+
+3.File PDF disimpan dengan nama data_debitur.pdf di folder project.
+
+4.Admin dapat langsung membuka atau mengunduh laporan tersebut.
 
 
 Manfaat Aplikasi:
