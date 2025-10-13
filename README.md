@@ -15,15 +15,15 @@ Fitur utama:
 
 Data yang Dikelola:
   
-    1.Sistem ini mengelola beberapa jenis data utama
+  1.Sistem ini mengelola beberapa jenis data utama
 
   2.Data Debitur/Nasabah – berisi identitas seperti nama, NIK, pekerjaan, dan penghasilan.
 
-3.Data Keuangan – meliputi pengeluaran, pinjaman, bunga, dan tenor pinjaman.
-Skor Risiko Kredit – hasil dari perhitungan rasio antara pengeluaran dan penghasilan (Debt to Income Ratio), yang dikategorikan menjadi:
-Low Risk
-Medium Risk
-High Risk
+  3.Data Keuangan – meliputi pengeluaran, pinjaman, bunga, dan tenor pinjaman.
+    Skor Risiko Kredit – hasil dari perhitungan rasio antara pengeluaran dan penghasilan (Debt to Income Ratio), yang dikategorikan menjadi:
+    - Low Risk
+    - Medium Risk
+    - High Risk
 
 Alur Kerja Sistem:
 1.Admin atau analis menginput data calon debitur ke sistem.
