@@ -26,15 +26,23 @@ Data yang Dikelola:
     - High Risk
 
 Alur Kerja Sistem:
+
 1.Admin atau analis menginput data calon debitur ke sistem.
+
 2.Sistem akan menghitung skor risiko secara otomatis berdasarkan data keuangan yang diinput.
+
 3.Data dapat ditampilkan, diperbarui, dihapus, atau disaring sesuai kebutuhan.
+
 4.Semua data dapat diekspor ke dalam format PDF untuk keperluan pelaporan atau arsip.
 
 Manfaat Aplikasi:
+
 1.Membantu menganalisis risiko kredit calon debitur secara cepat dan akurat.
+
 2.Menyediakan laporan data dalam format rapi dan profesional.
+
 3.Mempermudah admin atau analis kredit dalam memantau dan memperbarui data nasabah.
+
 4.Dapat dijadikan dasar pengembangan menuju sistem penilaian kredit yang lebih kompleks.
 
 Hasil Output:
